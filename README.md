@@ -7,6 +7,8 @@ openttd small map rail congestion scenario fixing.
 - linux mint 22.2 amd64
 - openttd 13.4
 
+<img width="1366" height="722" alt="image" src="https://github.com/user-attachments/assets/7a863622-fbd0-405d-a13e-84e17e504f2f" />
+
 ## Context
 - openttd
   - is a video game open source simulator based on the classic game Transport Tycoon Deluxe
@@ -23,6 +25,12 @@ openttd small map rail congestion scenario fixing.
   - fix improves logistics and income flow
 
 ## Video
+
+Click on the image below to access the youtube video<br>
+[![openttd railmotors](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhTLo_kzp2QvukfVkft5uYPdlhkGk40h30w71AxovJwg&s=10)](https://www.youtube.com/watch?v=3sY1QDWdwZo "openttd railmotors")<br>
+The image is part of the CC0 Public Domain and can be found below : <br>
+https://pxhere.com/en/photo/1071800
+
 
 
 ## License
